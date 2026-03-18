@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Website Copy Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="topbar">
+<div class="topbar-inner">
+<p class="brand">Local Copy Studio</p>
+</div>
+</header>
+
+<main class="page">
+<section class="hero">
+<p class="kicker">Prompt Engineering Portfolio Tool</p>
+<h1>AI Website Copy Generator for Local Businesses</h1>
+<p>
+Turn a business brief into conversion-focused website copy that is ready for homepage, services,
+and CTA sections.
+</p>
+<div class="meta-row">
+<span>Homepage Copy</span>
+<span>Services Blocks</span>
+<span>High-Intent CTAs</span>
+<span>Reusable Prompt</span>
+</div>
+</section>
+
+<section class="objective-card">
+<h2>What your objective really means</h2>
+<p>
+You are not just writing content. You are building a repeatable prompt system that agencies can
+use for any local client. This app helps you generate:
+</p>
+<ul>
+<li>Benefit-driven homepage copy</li>
+<li>Service-specific sections with clear outcomes</li>
+<li>Persuasive CTAs with trust and location context</li>
+<li>Tone-adapted messaging for different business types</li>
+</ul>
+</section>
+
+<section class="form-card">
+<h2>Client Brief</h2>
+<p class="section-note">Enter real client details to generate website-ready copy.</p>
+
+<div class="grid two-col">
+<label>
+Business Name
+<input id="name" placeholder="Example: ABC Salon">
+</label>
+
+<label>
+Business Type
+<input id="type" placeholder="Example: Salon, Cafe, Clinic, Agency">
+</label>
+
+<label>
+Location
+<input id="location" placeholder="Example: Bangalore">
+</label>
+
+<label>
+Target Audience
+<input id="audience" placeholder="Example: Working professionals">
+</label>
+
+<label>
+Tone
+<select id="tone">
+<option value="friendly" selected>Friendly (Salon/Cafe)</option>
+<option value="professional">Professional (Clinic/Agency)</option>
+<option value="confident-simple">Confident & Simple</option>
+</select>
+</label>
+
+<label>
+Primary Goal
+<select id="goal">
+<option value="bookings" selected>Increase Bookings</option>
+<option value="calls">Get More Calls</option>
+<option value="walk-ins">Drive Walk-ins</option>
+<option value="leads">Capture Leads</option>
+</select>
+</label>
+</div>
+
+<label>
+Services (one per line)
+<textarea id="services" placeholder="Haircut and styling&#10;Bridal makeup&#10;Hair spa and treatments"></textarea>
+</label>
+
+<label>
+Unique Selling Point
+<textarea id="usp" placeholder="Example: Senior stylists, premium products, transparent pricing"></textarea>
+</label>
+
+<div class="actions">
+<button id="generateBtn" type="button">Generate Client-Ready Copy</button>
+</div>
+</section>
+
+<section id="output" class="output-card" aria-live="polite">
+<h2>Generated Output</h2>
+<p class="placeholder">Fill the brief and click Generate Client-Ready Copy.</p>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
